@@ -5,13 +5,11 @@ node_modules/
 build/
 
 # Ignore environment variables file
-.env
 
 # Ignore log files
 *.log
 
 # Ignore IDE and editor files
-.vscode/
 .idea/
 
 # Ignore compiled binaries or executables
@@ -30,7 +28,6 @@ yarn.lock
 .DS_Store
 
 # Ignore .env.local files for local environment variables
-.env
-.env.local
 
 # Ignore any other files or directories specific to your project
+config.bat
